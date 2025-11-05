@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+
+    background-color: #081b31;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choice {
+    height: 200px;
+    width: 200px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.choice:hover {
+    opacity: 0.5;
+
+
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+
+#user-score,
+#comp-score {
+    font-size: 4rem;
+}
+
+#msg {
+    background-color: #081b31;
+    color: #fff;
+    font-size: 2rem;
+    display: inline;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+}
+
+.msg-container {
+    margin-top: 5rem;
+}
+@media (max-width: 600px) {
+  .choices {
+    display: flex;
+    flex-direction: column; /* icons ko ek ke niche ek rakhega */
+    justify-content: center; /* vertical center */
+    align-items: center; /* horizontal center */
+    margin: 0 auto; /* container ko center karega */
+  }
+}
+
